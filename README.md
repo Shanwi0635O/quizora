@@ -79,23 +79,19 @@ Gamification Module
 
 ---
 
-Available Quiz Categories
+Available Quiz Categories-
 
-Subject| Questions| Duration
+HTML and CSS
 
-HTML and CSS| 10| 10 minutes
+JavaScript
 
-JavaScript| 10| 10 minutes
+Python Programming
 
-Python Programming| 10| 10 minutes
+Database Management Systems
 
-Database Management Systems| 10| 10 minutes
+Computer Networks
 
-Computer Networks| 10| 10 minutes
-
-Total| 50| 50 minutes
-
-Each preconfigured quiz contains four options per question and follows a 50% passing threshold.
+Each quiz contains 10 questions and 4 options per question and follows a 50% passing. Each quiz duration is 10 minutes.
 
 ---
 
