@@ -263,12 +263,11 @@ Potential improvements include:
 
 Academic Information
 
-Particular| Details
 Project Title| Quizora – Online Quiz Application
+
 Student Name| SHANWI ANSARI
+
 Programme| Bachelor of Computer Applications (BCA)
-Subject| Full Stack Development
-Submission Date| 19 December 2026
 
 ---
 
