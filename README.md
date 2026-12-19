@@ -97,19 +97,31 @@ Each quiz contains 10 questions and 4 options per question and follows a 50% pas
 
 Technology Stack
 
-Component| Technology
-Frontend Framework| Next.js
-User Interface| React
-Programming Language| TypeScript
-Styling| Tailwind CSS
-Icons| Lucide React
-Data Visualization| Recharts
-Backend| Next.js Route Handlers
-Database| PostgreSQL
-Authentication| Supabase Auth
-Database Security| Row Level Security
-Version Control| Git and GitHub
-Cloud Deployment| Vercel
+Componen               Technology
+
+Frontend Framework      Next.js
+
+User Interface           React
+
+Programming Language   TypeScript
+
+Styling                Tailwind CSS
+
+Icons                  Lucide React
+
+Data Visualization      Recharts
+
+Backend           Next.js Route Handlers
+
+Database               PostgreSQL
+
+Authentication         Supabase Auth
+
+Database Security      Row Level Security
+
+Version Control        Git and GitHub
+
+Cloud Deployment        Vercel
 
 ---
 
