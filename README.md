@@ -97,8 +97,6 @@ Each quiz contains 10 questions and 4 options per question and follows a 50% pas
 
 Technology Stack
 
-Components Technology
-
 Frontend Framework- Next.js
 
 User Interface- React
