@@ -82,11 +82,17 @@ Gamification Module
 Available Quiz Categories
 
 Subject| Questions| Duration
+
 HTML and CSS| 10| 10 minutes
+
 JavaScript| 10| 10 minutes
+
 Python Programming| 10| 10 minutes
+
 Database Management Systems| 10| 10 minutes
+
 Computer Networks| 10| 10 minutes
+
 Total| 50| 50 minutes
 
 Each preconfigured quiz contains four options per question and follows a 50% passing threshold.
