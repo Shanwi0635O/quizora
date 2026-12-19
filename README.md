@@ -7,7 +7,9 @@ Live Website
 "Launch Quizora" (https://quizora-gold.vercel.app)
 
 Deployment Status: Live
+
 Hosting Platform: Vercel
+
 Database and Authentication: Supabase
 
 ---
