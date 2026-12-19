@@ -220,7 +220,7 @@ Students cannot assign themselves admin roles. To create an admin account:
 
 ## Live Website Link
 
-- Live URL: *Pending deployment (add your Vercel URL here after deploying)*
+- Live URL: https://quizora-gold.vercel.app/history
 
 ---
 
@@ -235,7 +235,7 @@ Students cannot assign themselves admin roles. To create an admin account:
 
 ## Author
 
-- **Name**: `[Your Full Name]`
-- **Roll Number / Student ID**: `[Your Roll Number]`
+- **Name**: `Shanwi Ansari`
+- **Student Code**: `BWU/BCA/24/112`
 - **Course**: Full Stack Development
 - **Submission Date**: 19 December 2026
